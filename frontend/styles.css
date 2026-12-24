@@ -1,0 +1,123 @@
+
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #1f2937;
+    border-bottom: 2px solid #7c3aed;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #d1d5db;
+}
+
+/* Contenido principal */
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+/* Buscador */
+.buscador {
+    background: #1f2937;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.buscador h2 {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 70%;
+    padding: 12px;
+    border: 1px solid #4b5563;
+    border-radius: 8px;
+    background: #374151;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 18px;
+    background: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-left: 5px;
+}
+
+button:hover {
+    background: #6d28d9;
+}
+
+/* Área de resultados */
+#resultado {
+    background: #1f2937;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    min-height: 100px;
+}
+
+/* Tarjeta del Pokémon */
+.pokemon-card {
+    background: #374151;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+    border: 1px solid #7c3aed;
+}
+
+.pokemon-card h2 {
+    color: #a78bfa;
+    text-transform: capitalize;
+    font-size: 28px;
+}
+
+.pokemon-image {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    margin: 15px auto;
+}
+
+.pokemon-info {
+    text-align: left;
+    line-height: 2;
+}
+
+.pokemon-info p {
+    border-bottom: 1px solid #4b5563;
+    padding: 5px;
+}
+
+.pokemon-info strong {
+    color: #c4b5fd;
+}
