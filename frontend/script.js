@@ -25,9 +25,7 @@ async function buscarPokemon() {
     try {
 
         // Consultar nuestro backend
-        const respuesta = await fetch(
-            `http://127.0.0.1:8000/pokemon/${nombre}`
-        );
+        const respuesta = await fetch(`https://api-explorer-backend.onrender.com/pokemon/${nombre}`);
 
         // Convertir la respuesta a JSON
         const datos = await respuesta.json();
